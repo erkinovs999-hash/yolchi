@@ -225,3 +225,5 @@ body[data-phase=menu] .racetoast,body[data-phase=lobby] .racetoast{top:var(--row
 .carousel .car-choice.klock img{filter:saturate(.35) brightness(.8)}.carousel .car-choice.klock>span:not(.price){display:none}
 
 .gfxbtn b{font-size:10px;font-weight:900;letter-spacing:.02em;color:#fff}.gfxbtn.on b{color:var(--lime)}
+
+.wxbtn{display:block;margin:8px auto 0;height:28px;padding:0 12px;border-radius:9px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.07);color:#fff;font:800 11.5px/1 inherit;cursor:pointer;touch-action:manipulation}.wxbtn:active{transform:scale(.96)}

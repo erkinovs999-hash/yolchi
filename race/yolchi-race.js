@@ -123,6 +123,10 @@
     $('best').textContent = bestOf(st) || '—';
     $('trkPrev').onclick = function () { Y.haptic(); T.set((T.id + n - 1) % n); };
     $('trkNext').onclick = function () { Y.haptic(); T.set((T.id + 1) % n); };
+    var WX = ['sun', 'cloud', 'rain'], WXN = { sun: '☀ Quyoshli', cloud: '☁ Bulutli', rain: '🌧 Yomg‘ir' }, wx = 'sun';
+    try { wx = localStorage.getItem('yolchi-wx') || 'sun'; } catch (e) {} if (!WXN[wx]) wx = 'sun';
+    $('wxBtn').textContent = WXN[wx];
+    $('wxBtn').onclick = function () { Y.haptic(); try { localStorage.setItem('yolchi-wx', WX[(WX.indexOf(wx) + 1) % 3]); sessionStorage.setItem('yolchi-step', 'mode'); } catch (e) {} location.reload(); };
   })();
   $('best').textContent = st.bestRace || '—';
 
