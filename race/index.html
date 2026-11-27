@@ -10,7 +10,7 @@
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 <script src="/tg.js?v=6"></script>
 <link rel="stylesheet" href="/ui/yolchi.css">
-<link rel="stylesheet" href="/race/yolchi-race.css?v=5">
+<link rel="stylesheet" href="/race/yolchi-race.css?v=6">
 </head>
 <body data-phase="menu" data-step="garage">
 <canvas id="scene" tabindex="0" aria-label="Poyga maydoni"></canvas>
@@ -38,6 +38,7 @@
     <button id="lights" class="iconbtn race-only" aria-pressed="true" aria-label="Faralar (L)"><span data-ic="light" data-c="#fff" data-s="15"></span></button>
     <button id="reset" class="iconbtn race-only" aria-label="Yo‘lga qaytish (R)"><span data-ic="refresh" data-c="#fff" data-s="15"></span></button>
     <button id="camera" class="iconbtn race-only" aria-label="Kamera (C)"><span data-ic="camera" data-c="#fff" data-s="15"></span></button>
+    <button id="gfx" class="iconbtn gfxbtn" aria-label="Grafika sifati"><b>HD</b></button>
     <button id="sound" class="iconbtn" aria-label="Dvigatel ovozi" aria-pressed="false"><span data-ic="sound" data-c="#fff" data-s="15"></span></button>
     <button id="help" class="iconbtn" aria-label="Yordam"><span data-ic="help" data-c="#fff" data-s="15"></span></button>
     <button id="exit-race" class="iconbtn race-only exit" aria-label="Chiqish"><span data-ic="exit" data-c="#fff" data-s="15"></span></button>
@@ -223,9 +224,9 @@
 
 <div id="fatal" class="fatal" hidden><div><b>O‘yin yuklanmadi.</b><p>Sahifani yangilab, qayta urinib ko‘ring.</p><a href="./" class="btn primary" style="height:44px;padding:0 18px">Qayta yuklash</a></div></div>
 
-<script src="/ui/yolchi.js?v=10"></script>
-<script src="/race/yolchi-race.js?v=8"></script>
-<script type="module" src="/race/race.js?v=car2"></script>
+<script src="/ui/yolchi.js?v=10"></script><script src="/ui/gfx.js?v=1"></script>
+<script src="/race/yolchi-race.js?v=9"></script>
+<script type="module" src="/race/race.js?v=hd1"></script>
 <noscript>O‘ynash uchun brauzerda JavaScript’ni yoqing.</noscript>
 </body>
 </html>

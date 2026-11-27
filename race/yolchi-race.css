@@ -223,3 +223,5 @@ body[data-phase=menu] .racetoast,body[data-phase=lobby] .racetoast{top:var(--row
 
 .carousel{max-width:calc(100% - var(--L) - var(--R) - 150px);overflow-x:auto;overflow-y:hidden;scrollbar-width:none;padding-bottom:2px}.carousel::-webkit-scrollbar{display:none}.carousel button{flex:none}
 .carousel .car-choice.klock img{filter:saturate(.35) brightness(.8)}.carousel .car-choice.klock>span:not(.price){display:none}
+
+.gfxbtn b{font-size:10px;font-weight:900;letter-spacing:.02em;color:#fff}.gfxbtn.on b{color:var(--lime)}

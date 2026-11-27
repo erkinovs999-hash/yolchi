@@ -104,6 +104,13 @@
   new MutationObserver(function () { $('track-shadow').setAttribute('d', tp.getAttribute('d') || ''); }).observe(tp, { attributes: true, attributeFilter: ['d'] });
   function coins() { document.querySelectorAll('.coins').forEach(function (el) { el.textContent = st.coins.toLocaleString('ru-RU'); }); }
   coins();
+  /* ---------- Grafika sifati: Avto → Tiniq → Tejamkor ---------- */
+  (function () {
+    var b = $('gfx'); if (!b || !window.ycGfx) return;
+    var ord = ['auto', 'high', 'low'], show = function () { var m = ycGfx.mode(); b.querySelector('b').textContent = { auto: 'HD', high: 'HD+', low: 'SD' }[m]; b.classList.toggle('on', m !== 'low'); };
+    b.onclick = function () { var m = ord[(ord.indexOf(ycGfx.mode()) + 1) % 3]; ycGfx.set(m); show(); Y.haptic(); Y.toast('Grafika: ' + ycGfx.label(m) + (m === 'auto' ? ' — telefon tezligiga qarab o‘zi moslashadi' : m === 'high' ? ' — eng tiniq, kuchli telefonlar uchun' : ' — tezroq ishlaydi')); };
+    show();
+  })();
   /* ---------- Trassa tanlash (almashtirilganda sahifa qayta yuklanadi) ---------- */
   var TR = { id: 0, name: 'Toshkent Ring' };
   function bestOf(s) { return TR.id ? (s.bestRaceT || {})[TR.id] : s.bestRace; }
